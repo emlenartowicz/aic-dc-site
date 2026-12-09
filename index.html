@@ -118,7 +118,7 @@ section.band + section{border-top:0}
 .slot-done a{color:var(--azure)}
 /* 09: the two picture cards (Em, 2026-11-24). The page's own card: white, the azure rule on top; the picture at the left on the page's stone. */
 .mats{margin-top:52px;display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.mat{background:#fff;border-top:2px solid var(--azure);display:grid;grid-template-columns:210px 1fr;text-decoration:none;color:inherit;min-height:270px;overflow:hidden;transition:box-shadow .15s}
+.mat{background:#fff;border-top:2px solid var(--azure);border-image:linear-gradient(90deg,var(--azure) 64%,#9cc0e6 64%) 1;display:grid;grid-template-columns:210px 1fr;text-decoration:none;color:inherit;min-height:270px;overflow:hidden;transition:box-shadow .15s}
 .mat:hover{box-shadow:0 8px 28px rgba(0,0,0,.08)}
 .mat .pic{position:relative;background:var(--stone);min-height:270px}
 .mat .txt{padding:30px 28px 30px;display:flex;flex-direction:column}
@@ -138,7 +138,7 @@ section.band + section{border-top:0}
 .person-name{display:block;font-weight:500;font-size:16px;line-height:20px}
 .person-meta{display:block;font-family:var(--mono);font-size:10px;line-height:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--azure)}
 .people-h{font-weight:400;font-size:26px;line-height:32px}
-.si-pic{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--stone);border-top:2px solid var(--azure);margin-bottom:10px;transition:background .15s}
+.si-pic{display:flex;align-items:center;justify-content:center;width:100%;aspect-ratio:1;background:var(--stone);border-top:2px solid var(--azure);border-image:linear-gradient(90deg,var(--azure) 64%,#9cc0e6 64%) 1;margin-bottom:10px;transition:background .15s}
 .person-signin:hover .si-pic{background:var(--azure-tint)}
 .si-dots{display:flex;flex-direction:column;gap:6px}.si-row{display:flex;gap:4px}
 .si-arrow{width:44%;height:auto;color:var(--azure)}
