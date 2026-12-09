@@ -257,7 +257,7 @@ footer{border-top:1px solid var(--line);padding:72px var(--gutter) 40px;font-siz
 <span class="label">09 · Resources</span>
 <h2 class="h2">Working materials, in the open.</h2>
 <div class="mats">
-<a class="mat" href="https://wg.aic-dc.net/the-standard.pdf"><div class="pic"><img class="bk" src="materials/standard-book.png" alt=""></div><div class="txt"><span class="tag">Working draft · PDF</span><h3>The Standard</h3><p>The framework in full: its reasoning, the licence text, and the path to adopting it (work in progress).</p><span class="go">Open the Standard →</span></div></a>
+<a class="mat" href="https://aic-dc.net/standard/"><div class="pic"><img class="bk" src="materials/standard-book.png" alt=""></div><div class="txt"><span class="tag">Working draft · PDF</span><h3>The Standard</h3><p>The framework in full: its reasoning, the licence text, and the path to adopting it (work in progress).</p><span class="go">Open the Standard →</span></div></a>
 <a class="mat" href="https://decks.aic-dc.net/"><div class="pic"><img class="sl s1" src="materials/slide-presentation.png" alt=""><img class="sl s2" src="materials/slide-workshop.png" alt=""><img class="ws" src="materials/worksheet.png" alt=""></div><div class="txt"><span class="tag">Presentations · Workshops</span><h3>Decks and worksheets</h3><p>Slides that present the framework, and workshop decks with worksheets for the sessions through which an organization prepares to adopt a licence (work in progress).</p><span class="go">Open the decks →</span></div></a>
 </div>
 </section>
@@ -283,7 +283,7 @@ footer{border-top:1px solid var(--line);padding:72px var(--gutter) 40px;font-siz
 <script>
 (function(){var n=document.querySelector('nav'),b=n&&n.querySelector('.toggle');if(!b)return;
 b.addEventListener('click',function(){var o=n.getAttribute('data-open')==='true';n.setAttribute('data-open',o?'false':'true');b.setAttribute('aria-expanded',o?'false':'true');});})();
-(function(){var b=document.querySelector('.dcm-btn'),m=document.getElementById('dcm-panel');if(!b||!m)return;function c(){m.hidden=true;b.setAttribute('aria-expanded','false');}b.addEventListener('click',function(e){e.stopPropagation();var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){c();b.focus();}});})();
+(function(){var b=document.querySelector('.dcm-btn'),m=document.getElementById('dcm-panel');if(!b||!m)return;function c(){m.hidden=true;b.setAttribute('aria-expanded','false');}b.addEventListener('click',function(e){e.stopPropagation();var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){c();b.focus();}});m.addEventListener('click',function(e){if(e.target.closest('a'))c();});addEventListener('pageshow',function(){c();if(m.contains(document.activeElement))document.activeElement.blur();});})();
 </script>
 </body>
 </html>
