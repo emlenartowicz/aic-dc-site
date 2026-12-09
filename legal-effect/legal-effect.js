@@ -1,11 +1,5 @@
-// aic-dc.net/legal-effect: the menu button, and the search box that opens a jurisdiction's card.
+// aic-dc.net/legal-effect: the search box that opens a jurisdiction's card (the site menu's script comes from site-menu/site_menu.py).
 (function () {
-  var b = document.querySelector('.mb'), m = document.getElementById('sitemenu');
-  function close() { m.hidden = true; b.setAttribute('aria-expanded', 'false'); }
-  b.addEventListener('click', function (ev) { ev.stopPropagation(); var o = m.hidden; m.hidden = !o; b.setAttribute('aria-expanded', o ? 'true' : 'false'); });
-  document.addEventListener('click', function (ev) { if (!m.hidden && !m.contains(ev.target)) close(); });
-  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !m.hidden) { close(); b.focus(); } });
-
   var inp = document.getElementById('jur'), rows = [].slice.call(document.querySelectorAll('.all li'));
   function norm(s) { return s.normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().trim(); }
   function go() {

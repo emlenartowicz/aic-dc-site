@@ -28,7 +28,7 @@
 </script>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=DM+Mono:wght@400;500&family=Source+Sans+3:wght@400;600&display=swap">
 <style>
 :root{--azure:#185fa5;--azure-deep:#0c4480;--azure-tint:#e6f0fa;--ink:#181816;--ink-2:#2a2a28;--body-soft:#4a4a45;--muted:#5a5a58;--quiet:#8a8a86;--faint:#b0afa8;--line:rgba(24,24,22,.1);--line-soft:rgba(24,24,22,.07);--linen:#fafaf7;--stone:#f7f7f5;
 --serif:"Lora",Georgia,serif;--mono:"DM Mono",ui-monospace,monospace;--grad-quote:linear-gradient(180deg,#185fa5,#7f77dd,#d4537e);--grad-spectrum:linear-gradient(90deg,#e84545,#f2a93b 20%,#f2d843 40%,#4caf50 55%,#185fa5 75%,#6a4faf);
@@ -43,6 +43,8 @@ a{color:inherit}
 .spectrum{height:4px;background:var(--grad-spectrum)}
 nav{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px 48px;border-bottom:1px solid var(--line-soft)}
 nav .aic img{height:34px;display:block}
+.dcm-lead{display:flex;align-items:center;gap:16px}
+.dcm-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;flex:none;background:rgba(255,255,255,.7);border:1px solid #C9C9C4;border-radius:8px;cursor:pointer}.dcm-btn:focus-visible,.dcm-panel a:focus-visible{outline:2px solid #185fa5;outline-offset:2px}.dcm-panel{position:absolute;left:0;top:calc(100% + 8px);z-index:50;width:340px;max-width:calc(100vw - 40px);background:#fff;border:1px solid #E8E8E4;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.1);padding:10px 0 12px;display:flex;flex-direction:column;font-family:"Source Sans 3",system-ui,sans-serif;text-transform:none;letter-spacing:0}.dcm-panel[hidden]{display:none}.dcm-panel a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;text-decoration:none;font-size:17px;color:#181816}.dcm-panel a:hover{color:#185fa5}.dcm-panel a[aria-current="page"]{color:#185fa5;font-weight:600}.dcm-panel .dcm-home{font-size:16px}.dcm-sep{margin:6px 0;border-top:1px solid #E8E8E4}.dcm-wrap{position:relative;display:inline-flex}
 nav .links{display:flex;gap:36px;align-items:center;font-family:var(--mono);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 nav .links a{text-decoration:none}
 nav .links a:hover{color:var(--azure)}
@@ -160,7 +162,7 @@ footer{border-top:1px solid var(--line);padding:72px var(--gutter) 40px;font-siz
 <body>
 <div class="spectrum"></div>
 <header>
-<nav aria-label="Primary"><a class="aic" href="https://ai-commons.org/" aria-label="AI Commons home"><img src="aic-wordmark.svg" alt="AI Commons"></a><button type="button" class="toggle" aria-expanded="false" aria-controls="links">MENU</button><div class="links" id="links"><a href="https://ai-commons.org/people">People</a><a class="on" href="https://ai-commons.org/registry" aria-current="true">Projects</a><a href="https://ai-commons.org/pillars">Pillars</a><a class="contact" href="https://ai-commons.org/contact">Contact</a></div></nav>
+<nav aria-label="Primary"><div class="dcm-lead"><div class="dcm-wrap"><button class="dcm-btn" type="button" aria-expanded="false" aria-controls="dcm-panel" aria-label="Menu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#181816" stroke-width="1.6" stroke-linecap="round"><path d="M3 5h12M3 9h12M3 13h12"/></svg></button><div id="dcm-panel" class="dcm-panel" role="navigation" aria-label="Site" hidden><a href="https://decks.aic-dc.net/">Decks and Worksheets</a><a href="https://licencemanager.aic-dc.net/">Licence Manager</a><a href="https://aic-dc.net/legal-effect/">Legal Effect across Jurisdictions</a><div class="dcm-sep"></div><a href="https://wg.aic-dc.net/the-standard.pdf">Standard</a><div class="dcm-sep"></div><a class="dcm-home" href="https://aic-dc.net/" aria-current="page"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#181816" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.2 9 3l6.5 5.2"/><path d="M4.5 7v7.5h3.5v-4h2v4h3.5V7"/></svg><span>AIC-DC Homepage</span></a></div></div><a class="aic" href="https://ai-commons.org/" aria-label="AI Commons home"><img src="aic-wordmark.svg" alt="AI Commons"></a></div><button type="button" class="toggle" aria-expanded="false" aria-controls="links">MENU</button><div class="links" id="links"><a href="https://ai-commons.org/people">People</a><a class="on" href="https://ai-commons.org/registry" aria-current="true">Projects</a><a href="https://ai-commons.org/pillars">Pillars</a><a class="contact" href="https://ai-commons.org/contact">Contact</a></div></nav>
 
 </header>
 <main>
@@ -281,6 +283,7 @@ footer{border-top:1px solid var(--line);padding:72px var(--gutter) 40px;font-siz
 <script>
 (function(){var n=document.querySelector('nav'),b=n&&n.querySelector('.toggle');if(!b)return;
 b.addEventListener('click',function(){var o=n.getAttribute('data-open')==='true';n.setAttribute('data-open',o?'false':'true');b.setAttribute('aria-expanded',o?'false':'true');});})();
+(function(){var b=document.querySelector('.dcm-btn'),m=document.getElementById('dcm-panel');if(!b||!m)return;function c(){m.hidden=true;b.setAttribute('aria-expanded','false');}b.addEventListener('click',function(e){e.stopPropagation();var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){c();b.focus();}});})();
 </script>
 </body>
 </html>
