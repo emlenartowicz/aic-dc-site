@@ -6,7 +6,7 @@
     var q = norm(inp.value); if (!q) return;
     var hit = rows.filter(function (r) { return norm(r.textContent).indexOf(q) === 0 || r.getAttribute('data-n').indexOf(q) === 0; })[0]
            || rows.filter(function (r) { return r.getAttribute('data-n').indexOf(q) >= 0; })[0];
-    if (hit) { location.hash = hit.querySelector('a').getAttribute('href'); }
+    if (hit) { location.hash = hit.querySelector('a').getAttribute('href'); rows.forEach(function (r) { r.hidden = false; }); }  // the card is open: the whole table comes back, as when a row is clicked (Em, 2026-12-09)
   }
   inp.addEventListener('input', function () {
     var q = norm(inp.value);
