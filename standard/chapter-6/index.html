@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Deployment Commitments Standard</title>
+    <meta name="description" content="The Deployment Commitments Standard of the AI Commons DC Working Group: the public edition, a working draft." />
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" />
+    <!-- The site menu's face (Source Sans 3), loaded as aic-dc.net loads it; the reading faces come with globals.css. -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&display=swap" />
+    <style data-dcm>.dcm-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;flex:none;background:rgba(255,255,255,.7);border:1px solid #C9C9C4;border-radius:8px;cursor:pointer}.dcm-btn:focus-visible,.dcm-panel a:focus-visible{outline:2px solid #185fa5;outline-offset:2px}.dcm-panel{position:absolute;left:0;top:calc(100% + 8px);z-index:50;width:340px;max-width:calc(100vw - 40px);background:#fff;border:1px solid #E8E8E4;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.1);padding:10px 0 12px;display:flex;flex-direction:column;font-family:"Source Sans 3",system-ui,sans-serif;text-transform:none;letter-spacing:0}.dcm-panel[hidden]{display:none}.dcm-panel a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 20px;text-decoration:none;font-size:17px;color:#181816}.dcm-panel a:hover{color:#185fa5}.dcm-panel a[aria-current="page"]{color:#185fa5;font-weight:600}.dcm-panel .dcm-home{font-size:16px}.dcm-sep{margin:6px 0;border-top:1px solid #E8E8E4}.dcm-wrap{position:relative;display:inline-flex}</style>
+    <script type="module" crossorigin src="/standard/assets/index-B-rx5VC0.js"></script>
+    <link rel="stylesheet" crossorigin href="/standard/assets/index-B03jI1K7.css">
+  </head>
+  <body>
+    <!-- THE TOP LINE. The site menu is DC Kit's one master (EmFiles/Setups/DC-Site/site-menu/site_menu.py), included
+         whole at build time by client/vite.config.ts, never re-typed. The reader fills the slot beside it. -->
+    <header class="pe-top">
+      <div class="dcm-wrap"><button class="dcm-btn" type="button" aria-expanded="false" aria-controls="dcm-panel" aria-label="Menu"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#181816" stroke-width="1.6" stroke-linecap="round"><path d="M3 5h12M3 9h12M3 13h12"/></svg></button><div id="dcm-panel" class="dcm-panel" role="navigation" aria-label="Site" hidden><a href="https://decks.aic-dc.net/">Decks and Worksheets</a><a href="https://licencemanager.aic-dc.net/">Licence Manager</a><a href="https://aic-dc.net/legal-effect/">Legal Effect across Jurisdictions</a><div class="dcm-sep"></div><a href="https://aic-dc.net/standard/" aria-current="page">Standard</a><div class="dcm-sep"></div><a class="dcm-home" href="https://aic-dc.net/"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="#181816" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 8.2 9 3l6.5 5.2"/><path d="M4.5 7v7.5h3.5v-4h2v4h3.5V7"/></svg><span>AIC-DC Homepage</span></a></div></div>
+      <div id="pe-top-slot"></div>
+    </header>
+    <div id="root"></div>
+    <script data-dcm>(function(){var b=document.querySelector('.dcm-btn'),m=document.getElementById('dcm-panel');if(!b||!m)return;function c(){m.hidden=true;b.setAttribute('aria-expanded','false');}b.addEventListener('click',function(e){e.stopPropagation();var o=m.hidden;m.hidden=!o;b.setAttribute('aria-expanded',o?'true':'false');});document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))c();});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){c();b.focus();}});})();</script>
+  </body>
+</html>
