@@ -3,7 +3,7 @@
 body{margin:0;background:#FAFAF7;font-family:"Source Sans 3",system-ui,sans-serif;color:#181816;-webkit-font-smoothing:antialiased}
 a{color:#185fa5}a:hover{color:#0c4480}
 .ripart{position:fixed;right:0;bottom:0;width:min(52vw,560px);aspect-ratio:210/296;background:url(/legal-effect/ripples.svg) no-repeat right bottom/contain;pointer-events:none;z-index:-1;-webkit-mask-image:linear-gradient(to top left,#000 35%,transparent 80%);mask-image:linear-gradient(to top left,#000 35%,transparent 80%)}
-.wrap{max-width:980px;margin:0 auto;padding:40px 32px 96px;display:flex;flex-direction:column;gap:56px}
+.wrap{max-width:calc(var(--dc-line,1120px) + 64px);margin:0 auto;padding:40px 32px 96px;display:flex;flex-direction:column;gap:56px}
 .top{position:relative;z-index:5;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;padding-bottom:22px;border-bottom:1px solid #E8E8E4}
 .tl{display:flex;align-items:center;gap:14px}
 .mb{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;padding:0;background:rgba(255,255,255,.7);border:1px solid #C9C9C4;border-radius:8px;cursor:pointer}
