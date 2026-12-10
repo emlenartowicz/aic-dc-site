@@ -91,6 +91,8 @@ section.band + section{border-top:0}
 .ask{border:1px solid var(--line);border-top:3px solid var(--azure);padding:40px 36px 44px}
 .ask h3{font-weight:400;font-size:34px;line-height:40px;letter-spacing:-.51px;margin-bottom:18px}
 .ask p{font-size:16.5px;line-height:28px;color:var(--body-soft)}
+@media (min-width:1024px){#s03{position:relative;padding-top:280px}#s03 > :not(.formulas-art):not(.art-credit){position:relative;z-index:1}.formulas-art{position:absolute;z-index:0;pointer-events:none;top:88px;right:calc(var(--gutter) - 20px);width:1000px;height:451px;background:url(formulas-art-above.png) no-repeat center/100% 100%}.fcard{display:inline-block;padding:14px 22px 16px;margin-left:-22px;background:rgba(255,255,255,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);border-radius:2px}.fcard .h2{margin-bottom:0}.art-credit{position:absolute;z-index:1;margin:0;right:calc(var(--gutter) - 4px);top:144px;writing-mode:vertical-rl;transform:rotate(180deg);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:12px;line-height:1.45;color:#8a8a86}}
+@media (max-width:1023px){.formulas-art,.art-credit{display:none}}
 .chain{margin-top:52px;display:grid;grid-template-columns:1fr 44px 1fr 44px 1fr;align-items:stretch}
 .node{border-top:2px solid var(--azure);padding-top:16px}
 .node .label{margin-bottom:8px}
@@ -199,12 +201,14 @@ footer{border-top:1px solid var(--line);padding:72px var(--gutter) 40px;font-siz
 </section>
 
 <section class="wrap" id="s03">
-<span class="label">03 · License and grammar</span>
-<h2 class="h2 xl">Shared formulas, freely adopted.</h2>
+<div class="formulas-art" aria-hidden="true"></div>
+<div class="fcard"><span class="label">03 · License and grammar</span>
+<h2 class="h2 xl">Shared formulas, freely adopted.</h2></div>
 <div class="asks">
 <div class="ask"><h3>License</h3><p>Each commitment attaches to an organization as it is and turns one dimension of its AI deployment into a commons: a part of the operation that others, not the owner alone, hold rights in. The instrument for this is a license: long before it governed the use of works, a license was what let others enter and act on someone's ground. The rights go to the people the deployment draws on and the people it reaches, and they can hold the deployer to them in their own name. The commitments act on the deployment, not on the artifact: whatever terms the AI came in on, the operation that runs it can still work as a commons.</p></div>
 <div class="ask"><h3>Framework</h3><p>A deployer adopts a commitment and declares it in public. Adoption is voluntary, and a commitment, once declared, binds the deployer from its publication. The commitments are organizational formulas in a common grammar. That grammar defines in common what every deployment would otherwise settle for itself: what counts as a deployment and what draws its boundary, how a commitment takes hold within the law an organization already operates under, and how it is passed on to suppliers and operators along the chain. So a commitment made in one deployment reads the same in the next, and the deployments connect.</p></div>
 </div>
+<p class="art-credit" data-slot="art-credit">Image: Robert Delaunay, <i>Rythme sans fin</i>, 1934.</p>
 </section>
 
 <section class="wrap" id="s04"><div class="split">
