@@ -29,10 +29,12 @@ section{display:flex;flex-direction:column;gap:18px}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
 .box{background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);border:1px solid #E8E8E4;border-radius:10px;box-shadow:0 2px 14px rgba(0,0,0,.04);padding:22px 24px 24px;font-size:17px;line-height:1.5;color:#5A5A58}
 .box strong{display:block;font-family:Lora,Georgia,serif;font-size:24px;line-height:1.22;font-weight:400;color:#181816;margin-bottom:8px}
-.find{gap:12px}
-.find label{font-size:15px;font-weight:600}
-.find input{height:52px;padding:0 16px;font-size:17px;font-family:inherit;border:1px solid #8a8a86;border-radius:8px;background:#fff;width:100%;max-width:560px}
-.hint{margin:0;font-size:14px;color:#5a5a58}
+.find{gap:16px;background:#EEF4FA;border:1px solid #C5D9EE;border-radius:12px;padding:34px 36px 30px}
+.find label{font-family:Lora,Georgia,serif;font-size:30px;line-height:1.2;font-weight:400;color:#181816}
+.find input{height:66px;padding:0 20px 0 58px;font-size:20px;font-family:inherit;color:#181816;border:2px solid #185fa5;border-radius:10px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='%23185fa5' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5L21 21'/%3E%3C/svg%3E") 20px center no-repeat;width:100%;box-shadow:0 8px 26px rgba(24,95,165,.16)}
+.find input::placeholder{color:#6a6a66}
+.find input:focus{outline:3px solid rgba(24,95,165,.32);outline-offset:2px}
+.hint{margin:0;font-size:15px;color:#5a5a58}
 .cards{display:contents}
 .card{display:none;background:#fff;border:2px solid #185fa5;border-radius:10px;box-shadow:0 10px 36px rgba(24,95,165,.16);padding:36px;flex-direction:column;gap:28px;scroll-margin-top:24px}
 .card:target{display:flex}  /* the result: an azure frame and the one-sentence answer on the pale tint (Em, 2026-12-09, option C) */
@@ -76,4 +78,4 @@ details[open] summary svg{transform:rotate(180deg)}
 .st.ok{color:#185fa5}
 /* The footer comes from site_menu.py (FOOTER_CSS). Its 72px stands above it; the column's own gap of 56px is taken back here. */
 .wrap>.dcf{margin-top:16px}
-@media (max-width:640px){.wrap{padding:24px 18px 64px;gap:40px}h1{font-size:36px}.lede{font-size:18px}.card{padding:24px}.foot{margin:4px -24px -24px;padding:20px 24px 24px}.ans{font-size:22px}.ch h2{font-size:28px}}
+@media (max-width:640px){.find{padding:22px 18px 20px}.find label{font-size:24px}.find input{height:58px;font-size:18px}.wrap{padding:24px 18px 64px;gap:40px}h1{font-size:36px}.lede{font-size:18px}.card{padding:24px}.foot{margin:4px -24px -24px;padding:20px 24px 24px}.ans{font-size:22px}.ch h2{font-size:28px}}
